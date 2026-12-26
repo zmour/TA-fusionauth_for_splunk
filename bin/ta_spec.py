@@ -1,0 +1,27 @@
+"""API description of this add-on, read by ta_core."""
+ADDON = "TA-fusionauth_for_splunk"
+ROOT = "ta_fusionauth_for_splunk"
+STREAMS = {'fusionauth_audit': {'sourcetype': 'fusionauth:audit',
+                      'spec': {'url': '{url}/api/system/audit-log/search',
+                               'headers': {'Authorization': '{api_token}'},
+                               'records': 'auditLogs',
+                               'time': 'insertInstant',
+                               'id': 'id',
+                               'start': ('start', 'epoch_ms'),
+                               'end': ('end', 'epoch_ms'),
+                               'params': {'orderBy': 'insertInstant ASC'},
+                               'page': {'type': 'offset',
+                                        'param': 'startRow',
+                                        'size_param': 'numberOfResults',
+                                        'size': 500}}},
+ 'fusionauth_logins': {'sourcetype': 'fusionauth:login',
+                       'spec': {'url': '{url}/api/system/login-record/search',
+                                'headers': {'Authorization': '{api_token}'},
+                                'records': 'logins',
+                                'time': 'instant',
+                                'start': ('start', 'epoch_ms'),
+                                'end': ('end', 'epoch_ms'),
+                                'page': {'type': 'offset',
+                                         'param': 'startRow',
+                                         'size_param': 'numberOfResults',
+                                         'size': 500}}}}
