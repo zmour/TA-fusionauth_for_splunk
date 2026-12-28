@@ -478,7 +478,7 @@
     "meta": {
         "name": "TA-fusionauth_for_splunk",
         "restRoot": "TA_fusionauth_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "FusionAuth Identity Audit Add-on for Splunk",
         "schemaVersion": "0.0.10",
         "supportedThemes": [
