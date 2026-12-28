@@ -55,3 +55,7 @@ FusionAuth is a trademark of its owner. This add-on is not affiliated with or en
 ## License
 
 Apache-2.0. Bundled libraries keep their own license.
+
+## Other platforms
+
+Microsoft Sentinel, Google SecOps and Elastic versions: see [ports/README.md](ports/README.md). They are not part of the Splunk package.
